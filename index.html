@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>To My Little Princess Rui</title>
+<style>
+body {
+  margin:0;
+  font-family:Poppins, Arial, sans-serif;
+  background:#000;
+  color:white;
+  overflow-x:hidden;
+}
+/* STARS BACKGROUND */
+.stars {
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:
+    radial-gradient(1px 1px at 20px 30px, #fff, transparent),
+    radial-gradient(1px 1px at 120px 150px, #fff, transparent),
+    radial-gradient(2px 2px at 240px 80px, #fff, transparent),
+    radial-gradient(1px 1px at 360px 220px, #fff, transparent),
+    radial-gradient(2px 2px at 480px 60px, #fff, transparent);
+  z-index:-3;
+  animation: twinkle 6s infinite alternate;
+}
+@keyframes twinkle { from{opacity:.4;} to{opacity:1;} }
+
+/* FLOATING HEARTS */
+.heart {
+  position:fixed;
+  color:coral;
+  font-size:18px;
+  animation: floatUp 10s linear infinite;
+  opacity:0.6;
+  z-index:-1;
+}
+@keyframes floatUp {
+  from{transform:translateY(110vh);}
+  to{transform:translateY(-10vh);}
+}
+
+/* CONTAINER */
+.container {
+  max-width:900px;
+  margin:auto;
+  padding:25px;
+  position:relative;
+  z-index:2;
+}
+
+/* BOXES */
+.coral-box {
+  border:2px solid coral;
+  border-radius:18px;
+  padding:18px;
+  margin:18px 0;
+  background:rgba(255,127,80,0.08);
+  box-shadow:0 0 18px rgba(255,127,80,0.35);
+}
+
+.coral-point {
+  border:2px solid coral;
+  border-radius:14px;
+  padding:12px;
+  margin:12px 0;
+  background:rgba(255,127,80,0.1);
+}
+
+.section-title {
+  color:coral;
+  text-align:center;
+  margin:60px 0 25px;
+  text-shadow:0 0 10px coral;
+}
+
+/* BUTTONS */
+.unlock-btn {
+  width:100%;
+  padding:20px;
+  margin:15px 0;
+  border-radius:20px;
+  border:3px solid coral;
+  background:transparent;
+  color:coral;
+  font-size:20px;
+  cursor:pointer;
+  box-shadow:0 0 20px rgba(255,127,80,0.4);
+}
+.unlock-btn:hover {
+  background:coral;
+  color:#000;
+}
+
+.hidden { display:none; }
+
+/* MUSIC */
+.music-btn {
+  display:block;
+  margin:20px auto;
+  border:2px solid coral;
+  background:#000;
+  color:coral;
+  padding:12px 18px;
+  border-radius:30px;
+  font-size:16px;
+  cursor:pointer;
+  box-shadow:0 0 15px coral;
+  z-index:999;
+}
+
+/* IMAGES */
+.gallery {
+  display:grid;
+  grid-template-columns:repeat(auto-fill, minmax(140px,1fr));
+  gap:12px;
+}
+.gallery img {
+  width:100%;
+  border-radius:12px;
+  border:2px solid coral;
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<!-- FLOATING HEARTS -->
+<div class="heart" style="left:10%;">💗</div>
+<div class="heart" style="left:30%;">💗</div>
+<div class="heart" style="left:50%;">💗</div>
+<div class="heart" style="left:70%;">💗</div>
+<div class="heart" style="left:90%;">💗</div>
+
+<div class="container">
+
+<!-- INTRO -->
+<div class="coral-box" style="text-align:center; margin-bottom:30px;">
+<h1 style="color:coral;">To My Little Princess 👑</h1>
+<p>Welcome to a world created just for you — a place where every moment feels like magic, and every word is true.</p>
+<p>This is our mini universe, built for you to take a little visit into my heart, wrapped in starlight and whispered wishes.</p>
+<p>Before we get started, my princess…</p>
+<p>✨ Turn on the music and feel the rollercoaster of our journey together. ✨</p>
+<button class="music-btn" id="musicBtn" onclick="toggleMusic()">🎵 Play Music</button>
+<audio id="bgMusic" loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+</div>
+
+<!-- WHY YOU'RE MAGIC -->
+<h2 class="section-title">Why You’re Magic ✨</h2>
+<div class="coral-point">⭐ The way you laugh—genuinely, without holding back</div>
+<div class="coral-point">⭐ How you remember small things I've said and bring them up later</div>
+<div class="coral-point">⭐ Your ability to make anyone feel seen and valued</div>
+<div class="coral-point">⭐ The courage it takes you to be vulnerable</div>
+<div class="coral-point">⭐ How you love with your whole heart, never halfway</div>
+<div class="coral-point">⭐ The light in your eyes when you talk about things you care about</div>
+
+<!-- LITTLE THINGS -->
+<h2 class="section-title">Little Things I Like About You</h2>
+<div class="coral-point">When you get mad at me and try to ignore me like… who do you think you are? You think that’s gonna stop me from loving you more?</div>
+<div class="coral-point">When you try to catch a glimpse of me in class… careful love, you are asking to be ruined.</div>
+<div class="coral-point">When you make sweet little terms like khujra and act like it’s nothing, but it drives me crazy.</div>
+<div class="coral-point">When you defended me because I don’t cuss and they were pushing me to.</div>
+<div class="coral-point">When you send me your VNs once in a while… yeah, that’s my favorite. Every single time.</div>
+
+<!-- IMAGE SECTION -->
+<h2 class="section-title">Our Pictures 📸</h2>
+<div class="coral-box">
+<div class="gallery">
+  <img src="https://via.placeholder.com/300x400?text=Rui+1">
+  <img src="https://via.placeholder.com/300x400?text=Rui+2">
+  <img src="https://via.placeholder.com/300x400?text=Rui+3">
+</div>
+</div>
+
+<!-- STORIES -->
+<button class="unlock-btn" onclick="toggleSection('stories')">💖 Unlock Our Memories</button>
+<div id="stories" class="hidden">
+<div class="coral-box"><h3>Our First Day 🤍</h3>
+That day everything was chaos, I came to my school for the first time and I was soo scared cuz I haven't been to school for months i didn't even knew where my class was and then some mam told me my class is upstairs but then i went upstairs and i didn't get it so i saw this beautiful girl in the distance who was looking out the balcony alone I tapped on her shoulders and then I saw her face my little rui I asked her confidently (in reality i was nervous as hell) "where is our class" she showed me and coincidentally she was in the same class as me.
+We were barely communicating cuz language barriers so we both talk in english. She stuck to me the whole day making sure that I was feeling safe and pumping my heart with feelings i have never felt before she was so coollll.
+And then she made that joke on me that if I am Muslim cuz I had dark circles and that was funny to me cuz she thought it was kajol.
+How I got her number??? I madeee the excuse that I need important questions for tmrs exams soo can I get ur number babygurl 😎 
+But after i reached homee I realised when i texted her she gave me the wrong number I was not disappointed but I was still waiting until at 1am I got a MSG from her saying sorry I forgot u can't text me cuz I turned of unknown notifications and she was searching my number the whole time (sweet na?)
+I was like is this woman crazy ???
+</div>
+
+<div class="coral-box"><h3>Our First Date 🤍</h3>
+Ahhh, that chaotic day! I had only two hours to plan everything with my friend, but somehow it all fell into place.
+First, we ended up at that park — totally unplanned — yet it felt like destiny had led us there. Every second with you made me wish time could just stop.
+Next, we went to the mandir, and being there with you felt like sealing our love with the universe’s own blessing. It was calm, sacred, and somehow perfect.
+Then we headed to the café. Some of my happiest memories with you were made there. I remember pulling your chair for a photo, and the way you smiled at me… it didn’t feel like a first date at all. No awkward nerves, no embarrassing moments — just you and me, everything making perfect sense.
+That day wasn’t perfect, but it didn’t need to be. With you, every little moment became a memory I’ll never forget. ❤️
+</div>
+
+<div class="coral-box"><h3>Evening Walk 🤍</h3>
+That evening… I don’t even know where to start, it was pure magic. After exams, completely exhausted and sleep-deprived, I felt like I had been transported to a whole other world — a world where it was just you and me.
+We went shopping, wandered around, and somehow every little thing turned into a memory I’ll never forget. The deepest talks, the silly jokes, the way you looked at me… it all made my heart race like nothing else could.
+I trusted you more that day than I’ve ever trusted anyone, and I loved you more than I ever thought possible. Every step, every glance, every laugh felt like a tiny miracle.
+That evening was simple, but it was perfect. With you, even the ordinary turns into something unforgettable. 💖
+</div>
+
+<div class="coral-box"><h3>Fare Day 🤍</h3>
+Omg, I traveled sooo much that day… like four hours straight 😭 But every second was sooo worth it because I got to go to the fare with youuu.
+That day felt like nothing else mattered — just you and me, surrounded by lights, music, and all the little chaos of the fair. Every ride, every laugh, every moment made me feel like I was exactly where I was supposed to be.
+I won’t say much here… cuz I’ve got a little surprise for that day that you’ll have to patiently wait for, like a good little girl 😏💖
+Just know this — I haven’t forgotten a single thing. That day, with all its craziness, is one of the memories I’ll hold closest forever.
+</div>
+</div>
+
+<!-- LOVE LETTERS -->
+<h2 class="section-title">Love Letters 💌</h2>
+
+<button class="unlock-btn" onclick="toggleSection('loveSmile')">⭐ On Your Smile</button>
+<div id="loveSmile" class="hidden coral-box">Your smile is the kind that rewrites my entire day. It's not just beautiful—it's honest. It says things you haven't spoken yet, and somehow I always understand.</div>
+
+<button class="unlock-btn" onclick="toggleSection('lovePresence')">⭐ On Your Presence</button>
+<div id="lovePresence" class="hidden coral-box">You don't need to do anything extraordinary. Just being near you makes ordinary moments feel like they matter. Like the world finally makes sense.</div>
+
+<button class="unlock-btn" onclick="toggleSection('loveHeart')">⭐ On Your Heart</button>
+<div id="loveHeart" class="hidden coral-box">You love fiercely, quietly, without fanfare. You see people—really see them—and somehow make them feel less alone. That's magic, and you don't even know it.</div>
+
+<button class="unlock-btn" onclick="toggleSection('loveStrength')">⭐ On Your Strength</button>
+<div id="loveStrength" class="hidden coral-box">You're stronger than you believe. I've watched you navigate impossible things with grace. You bend but never break. You're resilient in a way that takes my breath away.</div>
+
+<button class="unlock-btn" onclick="toggleSection('loveDreams')">⭐ On Your Dreams</button>
+<div id="loveDreams" class="hidden coral-box">Your dreams matter. Every single one. And I want to be the person who believes in them even when you forget to. Let me be your mirror when you can't see your own light.</div>
+
+<button class="unlock-btn" onclick="toggleSection('loveForever')">⭐ On Forever</button>
+<div id="loveForever" class="hidden coral-box">I don't know what forever looks like, but I know I want to find out with you. One day at a time, one moment at a time, one heartbeat at a time.</div>
+
+<!-- TIMER -->
+<h2 class="section-title">Our Time Together ⏱</h2>
+<div class="coral-box" style="text-align:center;">
+<span id="timer">0 days, 0 hours, 0 minutes</span>
+</div>
+
+<!-- FINAL SECRET MESSAGE -->
+<button class="unlock-btn" onclick="toggleSection('finalMsg')">🌹 Open My Heart</button>
+<div id="finalMsg" class="hidden coral-box" style="text-align:center; white-space:pre-line; line-height:1.8; font-size:18px;">
+She came like meaning into ordinary days,
+turned simple moments into quiet stays.
+With her, my heart forgot how to pretend,
+and learned that love need not defend.
+
+Her presence settles thoughts I cannot tame,
+the world feels clearer when I say her name.
+She doesn't promise heaven, grand or far,
+she makes a home of things already are.
+
+In her silence, I meet the self I tried to flee,
+the version of me I was too afraid to be.
+She doesn't fix me—she lets me see,
+I was never broken, only unfinished, only me.
+
+She teaches time to slow, not race,
+teaches longing how to rest in place.
+With her, forever isn't loud or smart,
+it's choosing again with a trembling heart.
+
+Now the year turns—old ghosts fall asleep,
+the future knocks, curious and deep.
+I don't ask it for fortune, gold, or art,
+just more mornings where I learn her heart.
+
+Let calendars burn, let numbers restart,
+I'll carry her name past every start.
+For when the world begins again tonight,
+she is my reason to step into the light.
+
+I love you,
+
+Forever yours
+</div>
+
+</div>
+
+<script>
+function toggleSection(id){
+  document.getElementById(id).classList.toggle("hidden");
+}
+
+function toggleMusic(){
+  let music=document.getElementById("bgMusic");
+  let btn=document.getElementById("musicBtn");
+  if(music.paused){ music.play(); btn.innerText="⏸ Pause Music"; }
+  else { music.pause(); btn.innerText="🎵 Play Music"; }
+}
+
+// FLOATING HEART RANDOMIZATION
+document.querySelectorAll('.heart').forEach(h=>{
+  h.style.animationDelay = Math.random()*5 + "s";
+  h.style.fontSize = (14 + Math.random()*16) + "px";
+});
+
+// TIMER
+function updateTimer(){
+  let start=new Date("2025-06-22T00:00:00");
+  let now=new Date();
+  let diff=Math.floor((now-start)/1000);
+  let days=Math.floor(diff/86400);
+  let hours=Math.floor((diff%86400)/3600);
+  let minutes=Math.floor((diff%3600)/60);
+  document.getElementById("timer").innerText=days+" days, "+hours+" hours, "+minutes+" minutes";
+}
+setInterval(updateTimer,1000);
+updateTimer();
+</script>
+
+</body>
+</html>
